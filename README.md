@@ -1,5 +1,5 @@
 **Total While Loop Problems**
-Questions
+<br>
 WAJP to print all the numbers from 1 to 10 using while loop.<br>
 WAJP to print all the numbers from 10 to 1 using while loop.<br>
 WAJP to print all the even numbers from 1 to 100 using while loop.<br>
